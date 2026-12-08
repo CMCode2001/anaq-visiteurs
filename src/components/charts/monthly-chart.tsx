@@ -72,6 +72,8 @@ export function MonthlyChart({
               color: "var(--card-foreground)",
               fontSize: 12,
             }}
+            // Sans nom de série, recharts afficherait « : 61 sollicitations ».
+            separator=""
             formatter={(value: number, _name, item) => [
               `${value} sollicitation${value > 1 ? "s" : ""} · ${item.payload.distinctUsers} usager${item.payload.distinctUsers > 1 ? "s" : ""}`,
               "",
