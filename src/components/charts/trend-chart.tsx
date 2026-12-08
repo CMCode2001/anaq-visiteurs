@@ -65,6 +65,8 @@ export function TrendChart({ data }: { data: CountBucket[] }) {
               color: "var(--card-foreground)",
               fontSize: 12,
             }}
+            // Sans nom de série, recharts afficherait « : 9 visiteur(s) ».
+            separator=""
             formatter={(value: number) => [`${value} visiteur(s)`, ""]}
             labelFormatter={(_label, payload) =>
               formatDate(payload?.[0]?.payload?.label)
